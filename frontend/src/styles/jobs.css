@@ -1,0 +1,11 @@
+.toolbar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-top: 16px; }
+.toolbar .field { flex: 1 1 180px; margin: 0; }
+.listings { align-items: start; }
+.listings progress { width: 100%; }
+.applied { color: var(--ok); font-weight: 600; }
+.application { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-top: 12px; }
+.application h3, .application p { margin: 0; }
+.badge { border-radius: 20px; padding: 4px 12px; font-weight: 600; background: var(--warn-bg); color: var(--warn); }
+.badge.under { background: var(--info-bg); color: var(--info); }
+.badge.accepted { background: var(--ok-bg); color: var(--ok); }
+.badge.rejected { background: var(--danger-bg); color: var(--danger); }

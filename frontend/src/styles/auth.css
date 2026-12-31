@@ -1,0 +1,13 @@
+.auth { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; background: var(--surface); }
+.auth-side { background: var(--side); color: #fff; display: flex; flex-direction: column; justify-content: center; padding: 48px; }
+.auth-side h2 { font-size: 2.4rem; margin: 12px 0 0; }
+.auth-form { width: min(400px, 100% - 32px); margin: auto; display: flex; flex-direction: column; gap: 6px; padding: 32px 0; }
+.auth-form input:not([type='checkbox']) { width: 100%; padding: 11px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+.password { display: flex; gap: 6px; }
+.row { display: flex; justify-content: space-between; flex-wrap: wrap; margin: 8px 0; }
+.error { color: var(--danger); margin: 0; font-size: 0.9rem; }
+.note { background: var(--bg); padding: 8px 12px; border-radius: 8px; }
+@media (max-width: 800px) {
+  .auth { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .auth-side { padding: 24px; }
+}

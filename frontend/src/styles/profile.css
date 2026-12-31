@@ -1,0 +1,19 @@
+.field { margin-bottom: 8px; min-width: 0; }
+.field label { display: block; font-weight: 600; }
+.field input, .field select, .field textarea { width: 100%; padding: 10px; border: 1px solid var(--field-line); border-radius: 8px; font: inherit; color: inherit; background: var(--field); }
+.field textarea { min-height: 90px; resize: vertical; }
+.field [aria-invalid='true'] { border-color: var(--danger); }
+fieldset.card { margin: 0 0 16px; min-width: 0; }
+legend { font-weight: 700; padding: 0 6px; }
+fieldset:disabled input, fieldset:disabled textarea { background: var(--bg); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn.secondary { background: var(--surface); color: var(--link); border: 1px solid var(--link); }
+.toggle { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0; }
+.toggle input { appearance: none; flex: none; width: 42px; height: 24px; border-radius: 12px; background: #9fb0cc; cursor: pointer; margin: 0; }
+.toggle input::before { content: ''; display: block; width: 18px; height: 18px; margin: 3px; border-radius: 50%; background: #fff; transition: 0.15s; }
+.toggle input:checked { background: var(--blue); }
+.toggle input:checked::before { transform: translateX(18px); }
+.toggle input:disabled { opacity: 0.4; cursor: not-allowed; }
+:root[data-large='true'] { font-size: 112.5%; }
+:root[data-compact='true'] .card { padding: 10px 12px; }

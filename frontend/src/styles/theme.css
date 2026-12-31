@@ -1,0 +1,31 @@
+/* All theme colours. Light is the default. */
+:root {
+  --blue: #1d5bd8; --navy: #102a56; --bg: #eef5ff; --line: #d5e2f5; --muted: #52637d;
+  --surface: #fff; --text: var(--navy); --link: var(--blue); --side: var(--navy); --side-edge: transparent;
+  --field: #fff; --field-line: var(--line); --shadow: #1d5bd80f;
+  --danger: #b42318; --danger-bg: #fdeaea; --ok: #176b3a; --ok-bg: #e2f5e9;
+  --warn: #7a4d00; --warn-bg: #fff4d6; --info: #1647ad; --info-bg: #e3edff;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0d1524; --line: #2c3d5e; --muted: #a9b8d4;
+  --surface: #162238; --text: #e6eefc; --link: #8ab4ff; --side: #09101e; --side-edge: #2c3d5e;
+  --field: #0f1a2e; --field-line: #5b75a6; --shadow: #0006;
+  --danger: #ffaba4; --danger-bg: #431d22; --ok: #86e0a6; --ok-bg: #143823;
+  --warn: #ffd27a; --warn-bg: #3d3014; --info: #a8c6ff; --info-bg: #1b3058;
+}
+:root[data-theme='dark'] .auth-form input:not([type='checkbox']) { background: var(--field); color: var(--text); border-color: var(--field-line); }
+
+.theme-btn { width: 36px; height: 36px; flex: none; justify-content: center; align-items: center; border-radius: 50%; }
+.navbar .theme-btn { margin-left: auto; }
+.navbar .theme-btn + .avatar { margin-left: 0; }
+.theme-btn.floating { position: fixed; top: 12px; right: 12px; z-index: 1; background: var(--surface); color: var(--text); border: 1px solid var(--field-line); }
+.theme-row span { display: inline-flex; align-items: center; gap: 8px; }
+
+/* Added only while the theme is switching */
+.theme-transition, .theme-transition *, .theme-transition *::before {
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s, box-shadow 0.25s, transform 0.15s !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-transition, .theme-transition *, .theme-transition *::before { transition: none !important; }
+}
